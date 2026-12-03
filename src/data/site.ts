@@ -9,8 +9,8 @@ export const site = {
   group: 'Kelompok 6',
   // Nama saja; NIM sengaja tidak ditampilkan di situs publik (privasi).
   members: [
-    'Gilbert Kindly Maribur Panggabean',
     'Syahril Maimubdy',
+    'Gilbert Kindly Maribur Panggabean',
     'Zafran Ali Ihsan Nasution',
     'Sabitha Sarah',
     'Askar Rasyid HA',
