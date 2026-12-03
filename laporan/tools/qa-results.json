@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Wizard (keyboard): Laptop memenuhi syarat",
+    "steps": "Isi 8 langkah dengan keyboard, lalu Lihat hasil",
+    "expected": "SIAP NAIK",
+    "actual": "SIAP NAIKLaptopmu memenuhi syarat Windows 11. · jalur 1: Naik ke Windows 11",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Wizard (keyboard): TPM belum aktif",
+    "steps": "Isi 8 langkah dengan keyboard, lalu Lihat hasil",
+    "expected": "HAMPIR SIAP",
+    "actual": "HAMPIR SIAPAda 1 pengaturan yang perlu diubah dulu. · jalur 1: Siapkan firmware: TPM, Secure Boot, UEFI",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Wizard (keyboard): Prosesor Celeron perlu dipastikan",
+    "steps": "Isi 8 langkah dengan keyboard, lalu Lihat hasil",
+    "expected": "PERLU DIPASTIKAN",
+    "actual": "PERLU DIPASTIKANAda 1 hal yang belum bisa kami pastikan. · readout \"Terbaca: Intel Celeron N4020 — perlu dipastikan\"",
+    "status": "Sesuai"
+  },
+  {
+    "name": "PC Health Check: hasil \"bisa naik\"",
+    "steps": "Pada hasil PERLU DIPASTIKAN, tekan \"Hasilnya: bisa naik\"",
+    "expected": "Blok tampil; putusan dihitung ulang menjadi SIAP NAIK",
+    "actual": "blok tampil: true · SIAP NAIKLaptopmu memenuhi syarat Windows 11.",
+    "status": "Sesuai"
+  },
+  {
+    "name": "PC Health Check: hasil \"tidak bisa\"",
+    "steps": "Tekan \"Hasilnya: tidak bisa\"",
+    "expected": "PINDAH JALUR",
+    "actual": "PINDAH JALURLaptopmu tidak bisa naik ke Windows 11, tapi belum waktunya dibuang.",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Wizard (keyboard): Laptop 2017 tidak memenuhi syarat",
+    "steps": "Isi 8 langkah dengan keyboard, lalu Lihat hasil",
+    "expected": "PINDAH JALUR",
+    "actual": "PINDAH JALURLaptopmu tidak bisa naik ke Windows 11, tapi belum waktunya dibuang. · jalur 1: Pindah ke Linux · distro 1: Linux Mint (Xfce)",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Salin tautan hasil lalu buka di tab baru",
+    "steps": "Tekan \"Salin tautan hasil\", buka tautan di tab tanpa sessionStorage",
+    "expected": "Putusan sama (PINDAH JALUR); data ada di hash #r=",
+    "actual": "hash #r= ada · PINDAH JALURLaptopmu tidak bisa naik ke Windows 11, tapi belum waktunya dibuang.",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Stylesheet cetak (Simpan sebagai PDF)",
+    "steps": "Emulasi media print pada halaman hasil",
+    "expected": "Nav, footer, grain tersembunyi; latar putih",
+    "actual": "nav none, footer none, grain none, latar rgb(255, 255, 255)",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Wizard (keyboard): Sudah memakai Windows 11",
+    "steps": "Isi 8 langkah dengan keyboard, lalu Lihat hasil",
+    "expected": "SUDAH WINDOWS 11",
+    "actual": "SUDAH WINDOWS 11Tinggal pastikan keamanannya. · jalur 1: Amankan Windows 11-mu",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Tautan hasil rusak",
+    "steps": "Buka /hasil#r=bukan-data-valid",
+    "expected": "Pesan \"Tautan hasil ini rusak atau sudah kedaluwarsa.\" dan tombol ke /cek",
+    "actual": "Tautan hasil ini rusak atau sudah kedaluwarsa.",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Jawaban tersimpan saat halaman dimuat ulang",
+    "steps": "Isi langkah 1–2 lalu muat ulang halaman",
+    "expected": "Kembali ke langkah prosesor dengan teks yang sama; kunci estafet:v1:answers di sessionStorage",
+    "actual": "Prosesornya apa? · \"i5 7200u\" · estafet:v1:answers",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Lanjut tanpa memilih jawaban",
+    "steps": "Tekan Lanjut di langkah 1 tanpa memilih",
+    "expected": "Tetap di langkah 1 dengan pesan untuk memilih atau \"Tidak tahu\"",
+    "actual": "Pilih jawaban dulu. Kalau tidak yakin, pilih \"Tidak tahu\".",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Tidak ada cookie",
+    "steps": "Periksa cookie setelah semua skenario",
+    "expected": "0 cookie",
+    "actual": "0 cookie",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Tidak ada error di console",
+    "steps": "Kumpulkan error console selama semua skenario",
+    "expected": "0 error",
+    "actual": "0 error",
+    "status": "Sesuai"
+  }
+]

@@ -1,0 +1,5 @@
+
+> estafet@1.0.0 typecheck
+> tsc -b
+
+exit 0

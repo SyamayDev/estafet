@@ -1,0 +1,12 @@
+{
+  "pcHealthCheck":  { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara pakai PC Health Check cek Windows 11" },
+  "win11Upgrade":   { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara upgrade Windows 10 ke Windows 11 resmi" },
+  "enableTpm":      { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara mengaktifkan TPM 2.0 Intel PTT AMD fTPM di BIOS" },
+  "esuEnroll":      { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara daftar ESU Windows 10" },
+  "verifyChecksum": { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara cek SHA256 file ISO di Windows" },
+  "bootableUsb":    { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara membuat flashdisk bootable Linux balenaEtcher atau Rufus" },
+  "installMint":    { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara install Linux Mint" },
+  "installZorin":   { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara install Zorin OS 18" },
+  "installUbuntu":  { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara install Ubuntu 26.04" },
+  "resetPc":        { "url": "", "title": "", "channel": "", "duration": "", "searchHint": "cara reset Windows 10 hapus semua data" }
+}

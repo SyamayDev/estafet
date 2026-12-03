@@ -1,0 +1,18 @@
+
+> estafet@1.0.0 check:videos
+> node scripts/check-videos.mjs
+
+Memeriksa 10 slot video di src/data/videos.json
+
+  KOSONG       pcHealthCheck    cari: cara pakai PC Health Check cek Windows 11
+  KOSONG       win11Upgrade     cari: cara upgrade Windows 10 ke Windows 11 resmi
+  KOSONG       enableTpm        cari: cara mengaktifkan TPM 2.0 Intel PTT AMD fTPM di BIOS
+  KOSONG       esuEnroll        cari: cara daftar ESU Windows 10
+  KOSONG       verifyChecksum   cari: cara cek SHA256 file ISO di Windows
+  KOSONG       bootableUsb      cari: cara membuat flashdisk bootable Linux balenaEtcher atau Rufus
+  KOSONG       installMint      cari: cara install Linux Mint
+  KOSONG       installZorin     cari: cara install Zorin OS 18
+  KOSONG       installUbuntu    cari: cara install Ubuntu 26.04
+  KOSONG       resetPc          cari: cara reset Windows 10 hapus semua data
+
+Ringkasan: 0 terisi, 10 kosong, 0 tidak valid.

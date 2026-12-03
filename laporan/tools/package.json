@@ -1,0 +1,9 @@
+{
+  "name": "estafet-laporan-tools",
+  "private": true,
+  "type": "module",
+  "description": "Alat bantu laporan: screenshot (Playwright). Terpisah dari aplikasi.",
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}

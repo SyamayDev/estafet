@@ -1,0 +1,371 @@
+@import "tailwindcss";
+
+@theme {
+  /* Matikan palet bawaan Tailwind supaya hanya token Estafet yang bisa dipakai. */
+  --color-*: initial;
+
+  /* Inti — dari referensi */
+  --color-charcoal: #1E1E1C;
+  --color-sand: #D8CBB3;
+  --color-blue: #2F6BFF;          /* Electric Blue */
+
+  /* Turunan charcoal (permukaan gelap) */
+  --color-charcoal-950: #141413;
+  --color-charcoal-800: #262624;
+  --color-charcoal-700: #302F2C;
+  --color-line-dark: #3A3935;     /* hairline di atas gelap */
+
+  /* Turunan sand (permukaan "kertas") */
+  --color-sand-50: #F1EBDF;
+  --color-sand-200: #E6DCC9;
+  --color-sand-400: #C2B496;
+  --color-line-light: #B9AC92;    /* hairline di atas sand */
+
+  /* Teks sekunder — kontras sudah dihitung ≥ 4.5:1 */
+  --color-muted-on-dark: #A39882; /* di atas charcoal: ±5.9:1 */
+  --color-muted-on-sand: #4F493E; /* di atas sand: ±5.6:1 */
+
+  /* Varian biru untuk TEKS */
+  --color-blue-600: #1F55E0;      /* hover tombol biru */
+  --color-blue-300: #6E97FF;      /* tautan/teks biru di atas charcoal: ±6.0:1 */
+  --color-blue-700: #1A44B8;      /* tautan/teks biru di atas sand: ±5.1:1 */
+
+  /* Status — HANYA dipakai di atas permukaan gelap */
+  --color-amber: #E3A33B;         /* "perlu diubah / perlu dipastikan": ±7.6:1 di charcoal */
+  --color-rust: #E2704F;          /* "tidak lulus": ±5.3:1 di charcoal */
+
+  /* Teks di atas Electric Blue selalu putih. */
+  --color-white: #FFFFFF;
+
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-charcoal);
+    color: var(--color-sand);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-charcoal);
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  @media (min-width: 768px) {
+    body {
+      font-size: 17px;
+    }
+  }
+
+  ::selection {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-blue-300);
+    outline-offset: 2px;
+  }
+
+  [data-surface="sand"] :focus-visible,
+  [data-surface="sand"]:focus-visible {
+    outline-color: var(--color-blue-700);
+  }
+
+  [data-surface="blue"] :focus-visible {
+    outline-color: var(--color-white);
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  code,
+  kbd,
+  pre {
+    font-family: var(--font-mono);
+  }
+}
+
+/* ── Tata letak ─────────────────────────────────────────────── */
+
+@utility container-x {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 16px;
+
+  @media (min-width: 768px) {
+    padding-inline: 24px;
+  }
+}
+
+@utility section-y {
+  padding-block: 64px;
+
+  @media (min-width: 768px) {
+    padding-block: 96px;
+  }
+
+  @media (min-width: 1280px) {
+    padding-block: 128px;
+  }
+}
+
+/* ── Tipografi ──────────────────────────────────────────────── */
+
+@utility h1-display {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+@utility h2-display {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+}
+
+@utility h3-title {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 1.375rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+/* Satu frasa per judul: Instrument Serif italic. */
+@utility serif-accent {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+@utility eyebrow-sm {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility measure {
+  max-width: 68ch;
+}
+
+/* Tautan teks: garis bawah dengan offset 4px saat hover. */
+@utility text-link {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-underline-offset 150ms ease, color 150ms ease;
+
+  &:hover {
+    text-underline-offset: 4px;
+  }
+}
+
+/* ── Term (istilah dengan definisi awam) ─────────────────────── */
+
+.term-wrap {
+  position: relative;
+  display: inline;
+}
+
+.term-btn {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: help;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.18em;
+}
+
+.term-pop {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 8px);
+  z-index: 40;
+  display: block;
+  width: max-content;
+  max-width: min(18rem, calc(100vw - 32px));
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--color-line-dark);
+  background-color: var(--color-charcoal-800);
+  color: var(--color-sand);
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-transform: none;
+  text-align: left;
+  white-space: normal;
+}
+
+.term-pop[hidden] {
+  display: none;
+}
+
+.term-pop-right {
+  left: auto;
+  right: 0;
+}
+
+.term-pop-label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-blue-300);
+}
+
+.cia-tag {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--color-blue-300);
+  background: none;
+  border: 1px solid var(--color-line-dark);
+  border-radius: 4px;
+  padding: 1px 6px;
+  cursor: help;
+  transition: border-color 150ms ease;
+}
+
+.cia-tag:hover {
+  border-color: var(--color-blue-300);
+}
+
+[data-surface="sand"] .term-pop {
+  border-color: var(--color-line-light);
+  background-color: var(--color-sand-50);
+  color: var(--color-charcoal);
+}
+
+[data-surface="sand"] .term-pop-label {
+  color: var(--color-blue-700);
+}
+
+/* ── Gerak ──────────────────────────────────────────────────── */
+
+.reveal-pending {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.reveal-done {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 500ms var(--ease-out-expo),
+    transform 500ms var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-pending,
+  .reveal-done {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* ── Cetak / PDF ────────────────────────────────────────────── */
+
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  html,
+  body,
+  [data-surface] {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    color: #000000 !important;
+    background-color: transparent !important;
+    border-color: #555555 !important;
+    box-shadow: none !important;
+  }
+
+  .no-print,
+  [data-grain] {
+    display: none !important;
+  }
+
+  .reveal-pending,
+  .reveal-done {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  a {
+    text-decoration: none !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+  }
+}

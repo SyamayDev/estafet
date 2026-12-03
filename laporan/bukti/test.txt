@@ -1,0 +1,150 @@
+
+ RUN  v4.1.12 C:/laragon/www/estafet
+
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) i5-7200U CPU @ 2.50…' → 'unsupported' 2ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) i5-8250U CPU @ 1.60…' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) i3-1005G1 CPU @ 1.2…' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > '11th Gen Intel(R) Core(TM) i5-1135G7 …' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > '12th Gen Intel(R) Core(TM) i5-1235U' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > '13th Gen Intel(R) Core(TM) i7-13700H' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) i7-10510U CPU @ 1.8…' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) i7-4510U CPU @ 2.00…' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) i5-2410M CPU @ 2.30…' → 'unsupported' 1ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) i5 CPU       M 520 …' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'i5 7200u' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) m3-7Y30 CPU @ 1.00G…' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) m3-8100Y CPU @ 1.10…' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) Ultra 5 125U' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Core(TM) 5 120U' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) N100' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Celeron(R) N4020 CPU @ 1.10G…' → 'uncertain' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Celeron(R) CPU N3350 @ 1.10G…' → 'uncertain' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Pentium(R) Silver N6000 @ 1.…' → 'uncertain' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Intel(R) Atom(TM) x5-Z8350 CPU @ 1.44…' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 5 3500U with Radeon Vega Mo…' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 3 3250U with Radeon Graphics' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 5 2500U with Radeon Vega Mo…' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 3 2200G with Radeon Vega Gr…' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 5 2600 Six-Core Processor' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 7 1700 Eight-Core Processor' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 5 PRO 3500U w/ Radeon Vega …' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen 7 7735HS with Radeon Graphi…' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Ryzen AI 9 HX 370 w/ Radeon 890M' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD A9-9425 RADEON R5, 5 COMPUTE CORE…' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD E2-9000e RADEON R2, 4 COMPUTE COR…' → 'unsupported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'AMD Athlon Silver 3050U with Radeon G…' → 'uncertain' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'Snapdragon (TM) 7c @ 2.40 GHz' → 'supported' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > '' → 'unrecognized' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — tabel 17.1 > 'prosesor biasa' → 'unrecognized' 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — detail > menambahkan catatan untuk generasi ke-7 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — detail > memberi catatan PC Health Check untuk Celeron/Pentium 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — detail > teks readout sesuai contoh UI 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — detail > menerima baris lengkap msinfo32 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — detail > Threadripper dan Ryzen 1600 AF tidak dipastikan 0ms
+ ✓ src/lib/cpu.test.ts > parseCpu — detail > Snapdragon 835 tidak didukung 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > i5-8250U, RAM 8, 256 SSD, TPM 2.0, UEFI+On, 64-bit, Win10 → ready 2ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > RAM 4 → ready + ram warn 1ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > TPM not-found → almost, fix enable-tpm 1ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > BIOS Legacy → almost, fix convert-uefi 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > 32-bit OS, x64 → almost, fix clean-install-64 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > RAM 2 → almost, fix add-ram 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > i5-7200U, RAM 4, HDD 500, TPM 2.0, UEFI+On, 64-bit → switch 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > Celeron N4020, RAM 4, 64 eMMC → check (cpu unknown, hint likely-yes) 1ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > Celeron N4020, 32 eMMC → switch (fail mengalahkan unknown) 1ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > Celeron N4020, TPM not-found → check, bukan switch 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > apa saja + Windows 11 → already-11 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > Ryzen 5 2500U → switch 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — tabel 17.2 > UEFI + Secure Boot Off → ready + tip enable-secure-boot 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — aturan tambahan > TPM tidak ada dan CPU gagal → tpm fail 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — aturan tambahan > UEFI + Unsupported → firmware fail 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — aturan tambahan > eMMC di bawah 64 GB → fail; HDD di bawah 64 GB → fixable 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — aturan tambahan > 32-bit x86 → fail; ARM → pass 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — aturan tambahan > semua "tidak tahu" → check, dengan n = 6 0ms
+ ✓ src/lib/verdict.test.ts > evaluate — aturan tambahan > Windows 7/8 + ready → catatan instalasi bersih 1ms
+ ✓ src/lib/verdict.test.ts > evaluate — aturan tambahan > hasil PC Health Check menimpa status CPU 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > sand / charcoal ≥ 4.5:1 1ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > sand / charcoal-950 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > sand / charcoal-800 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > sand / charcoal-700 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > muted-on-dark / charcoal ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > muted-on-dark / charcoal-950 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > muted-on-dark / charcoal-800 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > blue-300 / charcoal ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > blue-300 / charcoal-950 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > blue-300 / charcoal-800 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > blue-300 / charcoal-700 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > amber / charcoal ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > amber / charcoal-800 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > rust / charcoal ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > rust / charcoal-800 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > charcoal / sand ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > charcoal / sand-50 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > charcoal / sand-200 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > muted-on-sand / sand ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > muted-on-sand / sand-50 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > blue-700 / sand ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > blue-700 / sand-50 ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > white / blue-600 (tombol utama, bar pengumuman) ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > white / blue-700 (hover tombol utama) ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > white / charcoal (tombol di band CTA) ≥ 4.5:1 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > nilai acuan cocok dengan rumus WCAG 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > putih di atas #2F6BFF hanya untuk teks besar (≥ 3:1, < 4.5:1) 0ms
+ ✓ src/lib/contrast.test.ts > kontras WCAG 2.1 AA > #2F6BFF bukan warna teks kecil di atas charcoal (±3.7:1) 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > RAM 4, HDD 500 → [mint-xfce, zorin-lite, mint-cinnamon] + saran SSD 3ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > RAM 4, SSD 256, prefersWindowsLook → zorin-core pertama 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > RAM 8, SSD 256 → berisi ubuntu 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > RAM 4, SSD 256 → tidak berisi ubuntu 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > RAM 1 → kosong + reason 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > 32-bit OS, x86 → kosong + reason 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > Disk 16 → tidak berisi Mint maupun Ubuntu 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > RAM tidak tahu → pilihan aman 0ms
+ ✓ src/lib/recommend.test.ts > recommendDistros — 17.3 > ARM → kosong + reason 1ms
+ ✓ src/lib/recommend.test.ts > contoh hero > i5-7200U, RAM 4, HDD → switch dan distro pertama mint-xfce 2ms
+ ✓ src/lib/recommend.test.ts > recommendPaths — 11.6 > switch default → linux, esu, oper 0ms
+ ✓ src/lib/recommend.test.ts > recommendPaths — 11.6 > switch + aplikasi khusus Windows → esu, linux (dual-boot), oper 0ms
+ ✓ src/lib/recommend.test.ts > recommendPaths — 11.6 > switch tanpa distro → oper, esu 0ms
+ ✓ src/lib/recommend.test.ts > recommendPaths — 11.6 > ESU disembunyikan untuk Windows 7/8 0ms
+ ✓ src/lib/recommend.test.ts > recommendPaths — 11.6 > almost + convert-uefi + pemula → label minta bantuan 0ms
+ ✓ src/lib/recommend.test.ts > recommendPaths — 11.6 > already-11 → secure-11; ready → windows-11 lalu linux opsional 0ms
+ ✓ src/lib/misc.test.ts > windowsFromPlatformVersion > 15.0.0 → 11 2ms
+ ✓ src/lib/misc.test.ts > windowsFromPlatformVersion > 13.0.0 → 11 0ms
+ ✓ src/lib/misc.test.ts > windowsFromPlatformVersion > 10.0.0 → 10 0ms
+ ✓ src/lib/misc.test.ts > windowsFromPlatformVersion > 1.0.0 → 10 0ms
+ ✓ src/lib/misc.test.ts > windowsFromPlatformVersion > 0.3.0 → older 0ms
+ ✓ src/lib/misc.test.ts > windowsFromPlatformVersion > 0.0.0 → older 0ms
+ ✓ src/lib/misc.test.ts > detect > Firefox di Windows → ambiguous 0ms
+ ✓ src/lib/misc.test.ts > detect > Client Hints Windows 11 x86 64-bit 0ms
+ ✓ src/lib/misc.test.ts > detect > kegagalan Client Hints tidak melempar error 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > https://www.youtube.com/watch?v=dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > https://youtube.com/watch?v=dQw4w9WgXcQ&t=30s 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > https://youtu.be/dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > https://youtu.be/dQw4w9WgXcQ?si=abc 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > https://www.youtube.com/shorts/dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > https://www.youtube.com/embed/dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > youtube.com/watch?v=dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > tidak valid:  0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > tidak valid: abc 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > tidak valid: https://example.com/watch?v=dQw4w9WgXcQ 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > tidak valid: https://youtu.be/short 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > tidak valid: dQw4w9WgXcQ! 0ms
+ ✓ src/lib/misc.test.ts > extractYouTubeId > tidak valid: null 0ms
+ ✓ src/lib/misc.test.ts > share > encode → decode identik 4ms
+ ✓ src/lib/misc.test.ts > share > input rusak → error tertangani 0ms
+ ✓ src/lib/misc.test.ts > share > membaca hash #r= 0ms
+ ✓ src/lib/misc.test.ts > ics > berisi tanggal pengingat dan memakai \r\n 0ms
+ ✓ src/lib/misc.test.ts > ics > baris tidak lebih dari 75 oktet 0ms
+ ✓ src/lib/misc.test.ts > ics > escape koma, titik koma, dan backslash 0ms
+ ✓ src/lib/misc.test.ts > countdown > dari 2026-12-03 ke 2027-10-12 = 313 hari 2ms
+ ✓ src/lib/misc.test.ts > countdown > tidak pernah negatif 0ms
+ ✓ src/lib/misc.test.ts > timing video > total frame = 2700 0ms
+ ✓ src/lib/misc.test.ts > timing video > adegan bersambung tanpa celah 0ms
+ ✓ src/lib/misc.test.ts > timing video > label durasi 1:30 0ms
+
+ Test Files  5 passed (5)
+      Tests  140 passed (140)
+   Start at  19:43:36
+   Duration  572ms (transform 285ms, setup 0ms, import 532ms, tests 54ms, environment 0ms)
+
+exit 0

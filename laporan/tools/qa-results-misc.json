@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Tata letak responsif",
+    "steps": "Buka 11 halaman di lebar 360, 768, 1280, 1920 px",
+    "expected": "Tidak ada scroll horizontal",
+    "actual": "44 kombinasi tanpa scroll horizontal",
+    "status": "Sesuai"
+  },
+  {
+    "name": "prefers-reduced-motion",
+    "steps": "Emulasi reduced motion, buka landing page",
+    "expected": "Tidak ada elemen yang disembunyikan reveal; tongkat tanpa transisi",
+    "actual": "elemen tertunda: 0, transisi tongkat: none",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Video penjelasan dimuat lazy",
+    "steps": "Buka landing; hitung chunk ExplainerPlayer sebelum dan sesudah menekan putar",
+    "expected": "Sebelum klik 0 chunk; sesudah klik chunk dimuat dan video tampil, tanpa error/peringatan lisensi",
+    "actual": "sebelum 0, sesudah 1, konten video tampil, error 0, peringatan lisensi 0",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Aksesibilitas & meta dasar",
+    "steps": "Periksa tiap halaman: satu h1, lang=\"id\", alt gambar, nama tombol/tautan, rel noopener, meta description, skip link, landmark",
+    "expected": "Semua halaman memenuhi",
+    "actual": "11 halaman memenuhi",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Tautan \"Lewati ke konten\"",
+    "steps": "Tekan Tab sekali lalu Enter di landing",
+    "expected": "Fokus pertama = \"Lewati ke konten\", menuju #konten",
+    "actual": "Lewati ke konten → #konten",
+    "status": "Sesuai"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Semua rute terbuka",
+    "steps": "Buka 12 alamat (termasuk 2 alamat salah)",
+    "expected": "Setiap rute punya satu h1 dan <title>; alamat salah → 404",
+    "actual": "/ → \"Windows 10 berhenti.Laptopmu belum.\"; /cek → \"Kita mulai dari laptop yang mana?\"; /hasil → \"Belum ada jawaban untuk dihitung.\"; /panduan → \"Lima jalur, satu tujuan.\"; /panduan/windows-11 → \"Naik ke Windows 11, lalu amankan.\"; /panduan/siapkan-firmware → \"TPM, Secure Boot, dan UEFI. Sering cuma \"; /panduan/linux?distro=mint-xfce → \"Pindah ke Linux, langkah demi langkah.\"; /panduan/esu → \"ESU itu jembatan, bukan tujuan.\"; /panduan/oper → \"Oper laptopmu ke tangan yang tepat.\"; /tentang → \"Satu laptop yang tidak dibuang sudah ber\"; /jalur-tidak-ada → \"Jalur ini buntu.\"; /panduan/tidak-ada → \"Jalur ini buntu.\"",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Panduan Linux mengikuti ?distro=",
+    "steps": "Buka /panduan/linux?distro=zorin-lite",
+    "expected": "Distro terpilih: Zorin OS (Lite)",
+    "actual": "Zorin OS (Lite)",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Centang panduan tersimpan",
+    "steps": "Centang 2 butir di panduan Windows 11, lalu muat ulang",
+    "expected": "Kedua centang tetap ada; kunci estafet:v1:guide:windows-11",
+    "actual": "2 centang bertahan · {\"setelah-upgrade:update\":true,\"backup:selesai\":true}",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Reset centang",
+    "steps": "Tekan \"Reset centang\"",
+    "expected": "Semua centang hilang, kunci dihapus",
+    "actual": "tercentang: false, kunci: null",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Slot video kosong di production",
+    "steps": "Buka panduan dengan slot video kosong (build production)",
+    "expected": "Tidak ada kotak placeholder dan tidak ada iframe; langkah tetap utuh",
+    "actual": "placeholder: 0, iframe: 0, langkah: 7",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Hitung mundur ESU",
+    "steps": "Buka /panduan/esu",
+    "expected": "313 hari (dari tanggal perangkat hari ini)",
+    "actual": "313 hari",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Unduh pengingat kalender (.ics)",
+    "steps": "Tekan \"Unduh pengingat kalender (.ics)\"",
+    "expected": "File .ics dengan DTSTART;VALUE=DATE:20270912 dan baris \\r\\n",
+    "actual": "pengingat-esu-windows-10.ics · DTSTART ada · CRLF ya",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Cek ulang dari panduan firmware",
+    "steps": "Tekan \"Cek ulang di Estafet\" dengan jawaban tersimpan",
+    "expected": "Wizard di langkah TPM; prosesor & RAM tetap, TPM/firmware dikosongkan",
+    "actual": "Apakah ada TPMTPMChip keamanan di laptop yang menyimpan kunci enkripsi. 2.0? · cpu i5-8250U, RAM 8, tpm null",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Istilah <Term> dengan keyboard",
+    "steps": "Fokus ke istilah \"TPM\", Enter, lalu Esc",
+    "expected": "Popover terbuka, tertutup dengan Esc, fokus kembali",
+    "actual": "terbuka true, tertutup true, fokus kembali true",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Tidak ada request ke pihak ketiga",
+    "steps": "Catat semua host yang diminta selama pengujian panduan & rute",
+    "expected": "Hanya localhost (tanpa Google Fonts, YouTube, analytics)",
+    "actual": "hanya localhost",
+    "status": "Sesuai"
+  },
+  {
+    "name": "Tidak ada error di console",
+    "steps": "Kumpulkan error selama pengujian",
+    "expected": "0 error",
+    "actual": "0 error",
+    "status": "Sesuai"
+  }
+]
