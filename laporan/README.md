@@ -2,8 +2,9 @@
 
 | Berkas | Isi |
 |---|---|
-| `Laporan_Akhir_Kelompok6_Estafet.docx` | Laporan akhir (Word). Daftar Isi/Tabel/Gambar sudah diperbarui oleh Microsoft Word. |
-| `Laporan_Akhir_Kelompok6_Estafet.pdf` | Ekspor PDF dari Word (49 halaman; BAB I–V 35 halaman). |
+| `Laporan_Akhir_Kelompok6_Estafet_Ringkas.docx` | **Laporan akhir versi ringkas (yang dipakai).** 14 halaman; cover tanpa nomor, Kata Pengantar = i, BAB I = 1. Daftar Isi sudah diperbarui oleh Microsoft Word. |
+| `Laporan_Akhir_Kelompok6_Estafet_Ringkas.pdf` | Ekspor PDF dari Word untuk versi ringkas. |
+| `Laporan_Akhir_Kelompok6_Estafet.docx` / `.pdf` | Versi lengkap sebelumnya (49 halaman). Boleh dihapus; isinya juga tersimpan di git commit `ad2d2dd`. |
 | `FAKTA.md` | Daftar fakta yang dipakai laporan beserta asalnya. |
 | `OUTLINE.md` | Kerangka laporan. |
 | `CATATAN_KEKURANGAN.md` | Hal yang dilewati karena datanya tidak ada atau sumbernya tidak bisa diverifikasi. |
@@ -18,10 +19,16 @@
 ```bash
 # 1. Sunting laporan/src/content.py
 # 2. Bangun .docx (Python 3.11, virtualenv di laporan/tools/.venv berisi python-docx, pymupdf, pillow)
-laporan/tools/.venv/Scripts/python -I laporan/tools/build_report.py
+laporan/tools/.venv/Scripts/python -I laporan/tools/build_report.py laporan/Laporan_Akhir_Kelompok6_Estafet_Ringkas.docx
 ```
 
-Lalu perbarui field dan ekspor PDF dengan Word (PowerShell, dari folder `laporan`):
+Lalu perbarui Daftar Isi dan ekspor PDF dengan Word. Skrip ini aman walaupun Word sedang terbuka:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File laporan\tools\update_word.ps1 -Path laporan\Laporan_Akhir_Kelompok6_Estafet_Ringkas.docx
+```
+
+Cara manual (PowerShell, dari folder `laporan`):
 
 ```powershell
 $path = (Resolve-Path "Laporan_Akhir_Kelompok6_Estafet.docx").Path

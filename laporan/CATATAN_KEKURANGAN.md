@@ -2,6 +2,14 @@
 
 Hal yang dilewati atau dibatasi karena datanya tidak ada atau tidak bisa diverifikasi (3 Desember 2026).
 
+## 0. Perubahan atas permintaan pengguna (4 Desember 2026)
+
+Laporan diringkas menjadi 14 halaman dengan bahasa yang lebih sederhana. Bagian yang dihapus dari versi
+lengkap: Daftar Tabel, Daftar Gambar, Ringkasan, dan Lampiran 1–3. Tabel dan gambar dikurangi menjadi 4 tabel
+dan 3 gambar, dan Daftar Pustaka menjadi 10 sumber (semuanya terverifikasi). Penomoran halaman: cover tidak
+dihitung, Kata Pengantar dimulai dari halaman i. Bagian 1–4 di bawah ini ditulis untuk versi lengkap; isinya
+tetap berlaku sebagai latar belakang.
+
 ## 1. Sumber pustaka yang tidak dipakai
 
 | Sumber | Masalah | Dampak di laporan |

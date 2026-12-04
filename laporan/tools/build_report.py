@@ -409,7 +409,7 @@ def add_picture_para(doc_or_cell, path, width_cm, style="Gambar", max_h=MAX_FIG_
     return p
 
 
-def add_pair(doc, path_a, path_b, captions=None, cell_width=7.96, img_width=7.0, max_h=12.5):
+def add_pair(doc, path_a, path_b, captions=None, cell_width=7.96, img_width=7.6, max_h=10.5):
     table = doc.add_table(rows=1, cols=2)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
     table.autofit = False
@@ -646,24 +646,28 @@ def build():
     setup_styles(doc)
     page_setup(doc.sections[0])
 
+    # Section 1: cover saja, tidak dihitung dan tanpa nomor halaman.
     cover(doc)
     r = Renderer(doc, toc)
+
+    # Section 2: Kata Pengantar dan Daftar Isi, romawi kecil mulai dari i.
+    doc.add_section(WD_SECTION.NEW_PAGE)
     for b in blocks_front:
         r.render(b)
 
-    # Section 2: BAB I sampai akhir.
+    # Section 3: BAB I sampai akhir, angka arab mulai dari 1.
     doc.add_section(WD_SECTION.NEW_PAGE)
-    s1, s2 = doc.sections[0], doc.sections[1]
-    page_setup(s2)
     for b in blocks_main:
         r.render(b)
 
-    s1.different_first_page_header_footer = True
-    pg_num(s1, "lowerRoman")
-    footer_page(s1)
-    s2.different_first_page_header_footer = False
-    pg_num(s2, "decimal")
-    footer_page(s2)
+    s_cover, s_front, s_main = doc.sections[0], doc.sections[1], doc.sections[2]
+    for s in (s_cover, s_front, s_main):
+        page_setup(s)
+        s.different_first_page_header_footer = False
+    pg_num(s_front, "lowerRoman")
+    footer_page(s_front)
+    pg_num(s_main, "decimal")
+    footer_page(s_main)
 
     props = doc.core_properties
     props.title = C.TITLE
@@ -685,8 +689,9 @@ def build():
         else:
             settings.append(node)
 
-    doc.save(OUT)
-    print("ok", OUT)
+    out = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else OUT
+    doc.save(out)
+    print("ok", out)
 
 
 if __name__ == "__main__":

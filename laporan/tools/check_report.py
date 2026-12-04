@@ -8,7 +8,7 @@ from pathlib import Path
 import pymupdf
 
 LAPORAN = Path(__file__).resolve().parents[1]
-DOCX = LAPORAN / "Laporan_Akhir_Kelompok6_Estafet.docx"
+DOCX = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else LAPORAN / "Laporan_Akhir_Kelompok6_Estafet.docx"
 PDF = DOCX.with_suffix(".pdf")
 sys.path.insert(0, str(LAPORAN / "src"))
 import content as C  # noqa: E402
